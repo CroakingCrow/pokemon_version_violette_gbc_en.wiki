@@ -66,8 +66,8 @@ Yes, there is plenty to do after the Pokémon League, a good starting point is t
 
 ## How can I improve my chances of catching a Pokémon?
 
-- Lower Hp to minimum (Super Fang leaves the target at 1 HP)
-- Freeze more efficient
+- Lower HP to minimum (Super Fang leaves the target at 1 HP)
+- Freeze is more effective
 - Hold Down + B.
 - The Movedex contains hidden capture tips
 - Use Ultra Balls (fixed catch-rate Violette)
